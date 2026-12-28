@@ -6,6 +6,7 @@ public class AsposeCells {
             Workbook workbook = new Workbook("input.txt");
             workbook.save("Output.pdf");
         } catch (Exception e) {
+            System.err.println("Conversion failed: " + e.getMessage());
         }
     }
 }
