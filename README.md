@@ -15,3 +15,7 @@ java -cp "out;aspose-cells-24.4.jar" AsposeCells
 ```
 
 On Linux and macOS, use `:` instead of `;` in the class path. The result is saved as `Output.pdf`.
+
+## License
+
+Released under the [MIT License](LICENSE).
